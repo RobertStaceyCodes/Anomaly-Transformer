@@ -131,3 +131,4 @@ dmypy.json
 # Datasets (too large for GitHub)
 dataset/
 
+/checkpoints/
